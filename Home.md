@@ -15,41 +15,41 @@ For example: HighScoreManager* HSM = new HighScoreManager(10) // Creates a TOP T
 
 **Methods in class HighScoreManager:**
 
-- HighScoreManager(int top)
+- HighScoreManager(int top) //
 Construtor of the class.
 
-- void AddScore(string name, int score)
+- void AddScore(string name, int score) //
  Add new score to the leaderboard.
 
-- bool RemoveScore(string name)
+- bool RemoveScore(string name) //
  Remove score by name.
 
-- bool RemoveScore(int position) 
+- bool RemoveScore(int position) //
  Remove score by position in table.
 
-- Score* GetScore(string name) 
+- Score* GetScore(string name) //
  Get object Score by name.
 
-- Score* GetScore(int pos) 
+- Score* GetScore(int pos) //
  Get object Score by position in table.
 
-- void SetTop(int val) 
+- void SetTop(int val) //
  Set the top of the leaderboard (the amount of rows in table).
 
-- void ShowScores() 
+- void ShowScores() //
  Print out the leaderboard in console. 
 
-- list<Score*> GetListScores() const
+- list<Score*> GetListScores() const  //
  Get the entire list of scores.
 
 **Methods in class Score:**
 
-- Score(string name, int score)
+- Score(string name, int score) //
  Constructor of the class
 
-- string GetName() const
+- string GetName() const //
  Get player name in score.
 
-- int GetScore() const
+- int GetScore() const //
  Get amount of score in score.
 
