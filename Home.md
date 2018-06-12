@@ -30,16 +30,16 @@ Construtor of the class.
 - Score* GetScore(string name) 
  Get object Score by name.
 
--Score* GetScore(int pos) 
+- Score* GetScore(int pos) 
  Get object Score by position in table.
 
--void SetTop(int val) 
+- void SetTop(int val) 
  Set the top of the leaderboard (the amount of rows in table).
 
--void ShowScores() 
+- void ShowScores() 
  Print out the leaderboard in console. 
 
--list<Score*> GetListScores() const
+- list<Score*> GetListScores() const
  Get the entire list of scores.
 
 **Methods in class Score:**
