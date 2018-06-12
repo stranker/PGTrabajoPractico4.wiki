@@ -4,9 +4,9 @@ The HighScoreManager library contains enough functions to run a simple leaderboa
 
 How to install it:
 1. Add the folder HighScoreManager in your Project.
-2. Add the HighScoreManager\lib in your Project Settings>Linker>General>Aditional Library Directories
-3. Add the file HighScoreManager.lib in Project Settings>Linker>Input
-4. Include the header file <HighScoreManager> in order to use the functions of the librar
+2. Add the HighScoreManager\lib in your Project Settings>Linker>General>Aditional Library Directories.
+3. Add the file HighScoreManager.lib in Project Settings>Linker>Input.
+4. Include the header file <HighScoreManager> in order to use the functions of the library.
 
 How to use it:
 Create a new object HighScoreManager. The constructor needs an integer that works like a TOP.
